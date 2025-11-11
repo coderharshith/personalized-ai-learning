@@ -1,0 +1,5 @@
+student_external_id,quiz_id,score,taken_at
+S1,Q1,78,2025-01-01
+S1,Q2,83,2025-01-15
+S2,Q1,66,2025-01-02
+S3,Q1,92,2025-01-05
